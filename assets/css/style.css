@@ -1,0 +1,485 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+header h2 {
+    color: white;
+    font-size: 1.8rem;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+/* HERO */
+
+.hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.80)), url("https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_02_With_Logos_landscape.93ab5523.jpg&w=1366&q=75");
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 80px 40px;
+        box-sizing: border-box;
+    }
+    .caja-principal {
+    max-width: 600px;
+    animation: aparecer 1.5s ease;
+}
+
+/* BOTÓN */
+
+.boton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+
+    border: 2px solid white;
+    border-radius: 40px;
+
+    transition: 0.3s ease;
+}
+
+.boton:hover {
+    background: white;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* PLAY BUTTON */
+
+.overlay {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.play-btn {
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+
+    transition: 0.3s ease;
+}
+
+.play-btn span {
+    color: #6d6d6d;
+    font-size: 48px;
+    margin-left: 8px;
+}
+
+.play-btn:hover {
+    transform: scale(1.08);
+}
+
+/* SECCIONES */
+
+.seccion {
+    background: #000;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.seccion h2 {
+    font-family: Impact, Arial Black, sans-serif;
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+/* FECHA DE LANZAMIENTO */
+
+.fecha-lanzamiento {
+    background: #000;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 80px 20px;
+}
+
+.contenedor-fecha {
+    max-width: 900px;
+    width: 100%;
+}
+
+.disponible {
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #ff3c78,
+        #ff6b35,
+        #3e5fce
+    );
+
+    background-size: 200% 200%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.fecha {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0;
+
+    text-transform: uppercase;
+
+    background: linear-gradient(
+        135deg,
+        #ff3c78,
+        #ff6b35,
+        #3e5fce
+    );
+
+    background-size: 200% 200%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    animation: gradienteLetras 8s ease infinite;
+}
+
+
+/* ANIMACIONES */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gradienteLetras {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    header {
+        display: block;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .fecha {
+        font-size: 2rem;
+    }
+
+    .play-btn {
+        width: 90px;
+        height: 90px;
+    }
+
+    .play-btn span {
+        font-size: 36px;
+    }
+}
+
+.plataformas {
+    margin-top: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.plataformas img {
+    height: 55px;
+    width: auto;
+    opacity: 0.9;
+    transition: 0.3s ease;
+}
+
+.plataformas img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.historia {
+    background: radial-gradient(circle at center,
+        #16132d 0%,
+        #090814 45%,
+        #000000 100%);
+
+    padding: 140px 20px;
+}
+
+.contenedor-historia {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.historia h2 {
+    font-size: 5rem;
+    margin-bottom: 40px;
+    font-weight: 700;
+
+    background: linear-gradient(
+        135deg,
+        #d92f9d,
+        #ff6da9
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.historia p {
+    font-size: 2rem;
+    line-height: 1.4;
+    max-width: 950px;
+    font-weight: 500;
+
+    background: linear-gradient(
+        135deg,
+        #ff5ca8,
+        #ff9d8f
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/*personaje*/
+.personajes-oficial{
+    background:#000;
+    padding:120px 0;
+}
+
+.banner-personaje{
+    width:92%;
+    max-width:1300px;
+    margin:0 auto 100px auto;
+}
+
+.banner-personaje img{
+    width:100%;
+    display:block;
+    border-radius:20px;
+}
+
+.personaje-rockstar{
+    max-width:1300px;
+    margin:0 auto 180px auto;
+    padding:0 40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:80px;
+}
+
+.texto-personaje{
+    flex:1;
+}
+
+.texto-personaje h2{
+    font-size:5rem;
+    color:#f3efd5;
+    margin-bottom:40px;
+}
+
+.texto-personaje h3{
+    font-size:3rem;
+    line-height:1.1;
+    margin-bottom:35px;
+
+    background:linear-gradient(
+        135deg,
+        #ff5ab7,
+        #ffb7c7
+    );
+
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+
+.texto-personaje p{
+    color:white;
+    font-size:1.2rem;
+    line-height:1.6;
+    max-width:500px;
+}
+
+.imagen-personaje{
+    flex:1;
+}
+
+.imagen-personaje img{
+    width:100%;
+    display:block;
+    border-radius:10px;
+}
+
+@media(max-width:900px){
+
+    .personaje-rockstar{
+        flex-direction:column;
+    }
+
+    .texto-personaje h2{
+        font-size:3rem;
+    }
+
+    .texto-personaje h3{
+        font-size:2rem;
+    }
+
+}
+
+.cosas-leonida{
+    min-height: 70vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 100px;
+
+    padding: 120px 80px;
+
+    background: radial-gradient(
+        circle at center,
+        #171433 0%,
+        #0a0918 50%,
+        #000000 100%
+    );
+}
+
+.titulo-leonida{
+    flex:1;
+}
+
+.titulo-leonida h2{
+    font-size: 6rem;
+    line-height: .95;
+    margin: 0;
+
+    background: linear-gradient(
+        135deg,
+        #ff4fb8,
+        #ff8a8a
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.texto-leonida{
+    flex:1;
+}
+
+.texto-leonida p{
+    font-size: 2.2rem;
+    line-height: 1.3;
+    max-width: 500px;
+
+    background: linear-gradient(
+        135deg,
+        #ffb4c7,
+        #ff8a8a
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+/* SCROLL COVER EFFECT */
+
+.hero {
+    position: relative;
+}
+
+.scroll-cover {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #000;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 10;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scroll-cover-logo {
+    width: 280px;
+    max-width: 60vw;
+    opacity: 0;
+    transform: scale(0.92);
+    transition: opacity 0.15s ease, transform 0.15s ease;
+}
